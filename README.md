@@ -13,13 +13,13 @@ This implementation follows the classic URL shortener design pattern:
 
 ### Key Features
 
-✅ **Base 62 Encoding**: Uses 0-9, a-z, A-Z for maximum efficiency  
-✅ **No Collisions**: Guaranteed unique short URLs via auto-incrementing IDs  
-✅ **Caching**: In-memory cache for fast URL lookups  
-✅ **Analytics**: Click tracking for each shortened URL  
-✅ **301 Redirects**: Permanent redirects with browser caching  
-✅ **RESTful API**: Clean, documented API endpoints  
-✅ **Database**: SQLAlchemy ORM with SQLite (easily swappable to PostgreSQL)
+- **Base 62 Encoding**: Uses 0-9, a-z, A-Z for maximum efficiency
+- **No Collisions**: Guaranteed unique short URLs via auto-incrementing IDs
+- **Caching**: In-memory cache for fast URL lookups
+- **Analytics**: Click tracking for each shortened URL
+- **301 Redirects**: Permanent redirects with browser caching
+- **RESTful API**: Clean, documented API endpoints
+- **Database**: SQLAlchemy ORM with SQLite (easily swappable to PostgreSQL)
 
 ## Architecture
 
